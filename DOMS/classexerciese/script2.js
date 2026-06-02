@@ -1,0 +1,1 @@
+let paragraph = document.getElementById("info").innerHTML ="<strong>this is bold now!<strong>"

@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #111;
+    font-family: Arial, sans-serif;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: vh;
+}
+
+.id-card {
+    width: 260px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card-header {
+    background: #0a2d5a;
+    color: white;
+    padding: 5px;
+}
+
+.logo {
+    width: 50px;
+    margin-bottom: -20px;
+}
+
+profile {
+    margin-top: -40pxpx;
+    margin-bottom: -30px;
+}
+
+.profile img {
+    width: 100px;
+    height: 120px;
+    object-fit: cover;
+    border: 2px solid white;
+
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h2 {
+    margin: 10px 0 5px;
+    color: #0c2d4d;
+}
+
+.card-body h4 {
+    margin: 0 0 10px;
+    color: #555;
+}
+
+.card-body p {
+    margin: 5px 0;
+}
+
+.id-number {
+    margin: 15px auto;
+    background: #0c2d4d;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 80%;
+    font-weight: bold;
+}
+
+.border {
+    margin: 15px auto;
+    width: 80%;
+    height: 40px;
+    background: repeating-linear-gradient(to right,
+            #000,
+            #000 3px,
+            #fff 3px,
+            #fff 6px,
+        );
+}
+
+.barcode {
+    margin-top: -25px;
+    margin-bottom: -10px;
+    ;
+}
+
+.card-footer {
+    background: #ddd;
+    padding: 10px;
+    font-size: 14px
+}
